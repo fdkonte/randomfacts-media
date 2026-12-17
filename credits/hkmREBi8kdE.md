@@ -1,0 +1,213 @@
+# Image credits — The Kings of the Valley of the Kings \| Sleepy History to Fall Asleep To
+
+Video: https://www.youtube.com/watch?v=hkmREBi8kdE
+
+Every work below appears in the video and is used under the licence shown (title, author, licence, source). Licence texts: https://creativecommons.org/licenses/
+
+- File:Coffin of Ahmose I CG61002 Egyptian Museum Cairo.jpg by LindyEgypt (CC BY-SA 4.0) — https://upload.wikimedia.org/wikipedia/commons/b/b6/Coffin_of_Ahmose_I_CG61002_Egyptian_Museum_Cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Eastern Nile Delta Map.jpg by Egypt\_relief\_location\_map.jpg: Eric Gaba (Sting - fr:Sting) and NordNordWest (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Eastern_Nile_Delta_Map.jpg
+- A map of Canaan (8343807206).jpg by http://maps.bpl.org (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:A_map_of_Canaan_(8343807206).jpg
+- Soldiers, Tomb of Ahmose, Amarna by Aidan McRae Thomson (CC BY-SA 2.0) — https://www.flickr.com/photos/24141292@N02/40079860195
+- File:LintelDepictingAhmoseIWithGodMontu-BritishMuseum-August19-08.jpg by CaptMondo (CC BY 2.5) — https://upload.wikimedia.org/wikipedia/commons/8/82/LintelDepictingAhmoseIWithGodMontu-BritishMuseum-August19-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- File:Stela of Ahmose Honouring Tetisheri (Egyptian Museum CG 34002) d2.jpg by Stela\_of\_Ahmose\_Honouring\_Tetisheri\_(Egyptian\_Museum\_CG\_34002).jpg: Paul James Cowie (Pjamescowie)
+- Egypt.Giza.Sphinx.01.jpg by en:User:Hajor (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Egypt.Giza.Sphinx.01.jpg
+- Amarnamap.png by Briangotts (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Amarnamap.png
+- Representation of the deified queen Ahmose-Nefertari, the Great Royal Wife of Ahmose I. From Tomb TT359 at Deir el-Medina, Egypt. Neues Museum.jpg by Osama Shukir Muhammed Amin FRCP(Glasg) (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Representation_of_the_deified_queen_Ahmose-Nefertari,_the_Great_Royal_Wife_of_Ahmose_I._From_Tomb_TT359_at_Deir_el-Medina,_Egypt._Neues_Museum.jpg
+- Videos provided by Pexels (https://www.pexels.com) — Александр Лич
+- Busto\_de\_Hatshepsut\_-\_A740826.jpg by Rjcastillo (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Busto_de_Hatshepsut_-_A740826.jpg
+- Il tempio di Hatshepsut by Andrea Piroddi (CC BY-SA 3.0) — https://commons.wikimedia.org/w/index.php?curid=3519882
+- Egypt\_-\_Temple\_of\_Dendur\_2.jpg by Rosemania (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Egypt_-_Temple_of_Dendur_2.jpg
+- Mortuary\_Temple\_of\_Hatshepsut,\_LUXOR\_03.jpg by Bilal Detailz (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Mortuary_Temple_of_Hatshepsut,_LUXOR_03.jpg
+- File:Quartz sarcophagus of Queen Hatshepsut.jpg by Merja Attia (CC BY-SA 2.0) — https://upload.wikimedia.org/wikipedia/commons/a/a4/Quartz_sarcophagus_of_Queen_Hatshepsut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Mortuary\_Temple\_of\_Hatshepsut,\_LUXOR\_07.jpg by Bilal Detailz (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Mortuary_Temple_of_Hatshepsut,_LUXOR_07.jpg
+- Linear\_Dunes,\_Great\_Sand\_Sea,\_Egypt\_-\_NASA\_Earth\_Observatory.jpg by NASA's Earth Observatory (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Linear_Dunes,_Great_Sand_Sea,_Egypt_-_NASA_Earth_Observatory.jpg
+- Relief fragments from the funerary temple of pharaoh Hatshepsut, boat trip 03.jpg by ArchaiOptix (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Relief_fragments_from_the_funerary_temple_of_pharaoh_Hatshepsut,_boat_trip_03.jpg
+- Videos provided by Pexels (https://www.pexels.com) — antonio filigno, AXP Photography, Diego F. Parra, Luisa Castillo Osorio, K, Balázs Gábor, Yahya Idrıs
+- Hieroglyphs-temple-Ombos-Egypt.jpg by Eagleye Karter (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Hieroglyphs-temple-Ombos-Egypt.jpg
+- Carvings on the wall, Hoysaleswara Temple, Halebidu, Hassan, Karnataka, India (2022).jpg by Avisek Roy (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Carvings_on_the_wall,_Hoysaleswara_Temple,_Halebidu,_Hassan,_Karnataka,_India_(2022).jpg
+- File:Carved relief from the temple walls of Kalabsha by John Campana.jpg by https://www.flickr.com/photos/10647023@N04/  (Mr. John Campana) (CC BY 2.0) — https://upload.wikimedia.org/wikipedia/commons/8/8d/Carved_relief_from_the_temple_walls_of_Kalabsha_by_John_Campana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Kom Ombo Temple, Egypt by S J Pinkney (CC BY 2.0) — https://www.flickr.com/photos/16722060@N07/2706635676
+- The\_Temple\_of\_Kalabsha\_by\_Dennis\_G.\_Jarvis.jpg by Dennis G. Jarvis (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:The_Temple_of_Kalabsha_by_Dennis_G._Jarvis.jpg
+- File:Augustus-in-Kalabsha.jpg by hu:User:Lassi (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/d/d7/Augustus-in-Kalabsha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Temple\_Reliefs\_at\_Kalabsha\_(III).jpg by isawnyu (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Temple_Reliefs_at_Kalabsha_(III).jpg
+- Egypt-9A-106 - Temple of Dakka by archer10 (Dennis) (CC BY-SA 2.0) — https://www.flickr.com/photos/22490717@N02/2216648209
+- The Temple at Kalabsha (I) by isawnyu (CC BY 2.0) — https://www.flickr.com/photos/34561917@N04/5913197834
+- The Temple at Kalabsha (II) by isawnyu (CC BY 2.0) — https://www.flickr.com/photos/34561917@N04/5912637977
+- The Temple at Kalabsha (IV) by isawnyu (CC BY 2.0) — https://www.flickr.com/photos/34561917@N04/5912639687
+- File:Egypte Kalabsha Ka Mandulis.JPG by Ben Pirard (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/b/b0/Egypte_Kalabsha_Ka_Mandulis.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Temple of Kalabsha by Verity Cridland (CC BY 2.0) — https://www.flickr.com/photos/58789412@N00/8430730552
+- Kufu's Great pyramid by Bernt Rostad (CC BY 2.0) — https://www.flickr.com/photos/67975030@N00/232528949
+- Hypostyle Hall of the Hathor Temple at Dendera (V) by isawnyu (CC BY 2.0) — https://www.flickr.com/photos/34561917@N04/8389745719
+- File:Flickr - schmuela - IMG 6634.jpg by Karen Green (CC BY-SA 2.0) — https://upload.wikimedia.org/wikipedia/commons/4/4f/Flickr_-_schmuela_-_IMG_6634.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Videos provided by Pexels (https://www.pexels.com) — Zehra Rekibe Başol, DANIELA LAURA GONZALEZ
+- Tumba de Ramsés V y de Ramsés VI, Valle de las Reyes, Luxor, Egipto, 2022-04-03, DD 48.jpg by Diego Delso (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Tumba_de_Ramsés_V_y_de_Ramsés_VI,_Valle_de_las_Reyes,_Luxor,_Egipto,_2022-04-03,_DD_48.jpg
+- Amenhotep II at the Temple of Amada, Lake Nasser, Egypt by Following Hadrian (CC BY-SA 2.0) — https://www.flickr.com/photos/41523983@N08/51936001436
+- Coffin\_of\_Ramesses\_II\_01.jpg by Merytat3n (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Coffin_of_Ramesses_II_01.jpg
+- External\_Trappings\_of\_Tutankhamun\_2018.jpg by Matthew Dillon (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:External_Trappings_of_Tutankhamun_2018.jpg
+- Videos provided by Pexels (https://www.pexels.com) — AXP Photography
+- Entrance\_celing\_of\_Ramses\_IV\_tomb\_in\_the\_Valley\_of\_the\_Kings\_(KV2).jpg by Strike28 (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Entrance_celing_of_Ramses_IV_tomb_in_the_Valley_of_the_Kings_(KV2).jpg
+- Tumba\_de\_Ramsés\_V\_y\_de\_Ramsés\_VI,\_Valle\_de\_las\_Reyes,\_Luxor,\_Egipto,\_2022-04-03,\_DD\_48.jpg by Diego Delso (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Tumba_de_Ramsés_V_y_de_Ramsés_VI,_Valle_de_las_Reyes,_Luxor,_Egipto,_2022-04-03,_DD_48.jpg
+- File:Egypt, Luxor, King's Valey - panoramio - Alx R (3).jpg by Alx R (CC BY 3.0) — https://upload.wikimedia.org/wikipedia/commons/2/24/Egypt%2C_Luxor%2C_King%27s_Valey_-_panoramio_-_Alx_R_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Amun\_and\_Amunet\_Dyad\_in\_the\_court\_of\_the\_6th\_pylon\_in\_Karnak\_-\_schmuela\_-\_IMG\_7437.jpg by Karen Green (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Amun_and_Amunet_Dyad_in_the_court_of_the_6th_pylon_in_Karnak_-_schmuela_-_IMG_7437.jpg
+- The Temple to Ramesses II at Abu Simbel (XV) by isawnyu (CC BY 2.0) — https://www.flickr.com/photos/34561917@N04/6960065757
+- KV17,\_the\_tomb\_of\_Pharaoh\_Seti\_I\_of\_the\_Nineteenth\_Dynasty,\_Burial\_chamber\_J,\_Valley\_of\_the\_Kings,\_Egypt\_(49845803558).jpg by Carole Raddato from Frankfurt, Germany (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:KV17,_the_tomb_of_Pharaoh_Seti_I_of_the_Nineteenth_Dynasty,_Burial_chamber_J,_Valley_of_the_Kings,_Egypt_(49845803558).jpg
+- قوارب\_أبيدوس.jpg by أحمد بن طارق (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:قوارب_أبيدوس.jpg
+- Videos provided by Pexels (https://www.pexels.com) — AXP Photography, Diego F. Parra
+- File:Flickr - Nic's events - British Museum with Cory and Mary, 6 Sep 2007 - 128.jpg (CC BY-SA 2.0) — https://upload.wikimedia.org/wikipedia/commons/d/df/Flickr_-_Nic%27s_events_-_British_Museum_with_Cory_and_Mary%2C_6_Sep_2007_-_128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Musée\_égyptien\_-\_Intérieur\_d'une\_salle\_-\_sarcophage\_d'un\_roi\_hérétique,\_XVIIIème\_dynastie\_-\_Le\_Caire\_-\_Médiathèque\_de\_l'architecture\_et\_du\_patrimoine\_-\_AP62T163567.jpg by Gabriel Bretocq (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Musée_égyptien_-_Intérieur_d'une_salle_-_sarcophage_d'un_roi_hérétique,_XVIIIème_dynastie_-_Le_Caire_-_Médiathèque_de_l'architecture_et_du_patrimoine_-_AP62T163567.jpg
+- Sarcophagus\_of\_King\_Ai,\_XVIIIth\_dynasty.\_(1902)\_-\_TIMEA.jpg (CC BY-SA 2.5) — https://commons.wikimedia.org/wiki/File:Sarcophagus_of_King_Ai,_XVIIIth_dynasty._(1902)_-_TIMEA.jpg
+- ThebesKV23Chamber.jpg by Roland Unger (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:ThebesKV23Chamber.jpg
+- Horemheb\_relief\_(\_part\_Sakkara\_grave\_Horemheb\_southern\_wall\_18d\_1325\_bc,\_RMO\_Leiden)\_(8614951492).jpg by rob koopman from Leiderdorp, netherlands (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Horemheb_relief_(_part_Sakkara_grave_Horemheb_southern_wall_18d_1325_bc,_RMO_Leiden)_(8614951492).jpg
+- Philae\_Temple\_R03.jpg by Marc Ryckaert (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Philae_Temple_R03.jpg
+- Luxor\_temple9\_c.jpg by Luxor\_temple9.JPG: Rémih derivative work: JMCC1 (talk) (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Luxor_temple9_c.jpg
+- Victory\_stela\_of\_Psamtik\_II\_at\_Kalabsha\_by\_John\_Campana.jpg by tutincommon (John Campana) (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Victory_stela_of_Psamtik_II_at_Kalabsha_by_John_Campana.jpg
+- File:Karnak Xe pylone 06.jpg by Neithsabes (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/8/8c/Karnak_Xe_pylone_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- File:Karnak Xe pylone 07.jpg by Neithsabes (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/c/c7/Karnak_Xe_pylone_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Mortuary Temple of Hatshepsut, LUXOR 05.jpg by Bilal Detailz (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Mortuary_Temple_of_Hatshepsut,_LUXOR_05.jpg
+- 27286: Karnak pylons by Panegyrics of Granovetter (CC BY-SA 2.0) — https://www.flickr.com/photos/37174512@N03/52125777089
+- Talatat block showing Nefertitit or one of her daughters worshipping the Aten, ca. 1340 BCE; Fitzwilliam Museum, Cambridge by Prof. Mortel (CC BY 2.0) — https://www.flickr.com/photos/43714545@N06/53702885505
+- File:La tombe de Horemheb (KV.57) (Vallée des Rois Thèbes ouest) -2.jpg by Jean-Pierre Dalbéra (CC BY 2.0) — https://upload.wikimedia.org/wikipedia/commons/7/7c/La_tombe_de_Horemheb_%28KV.57%29_%28Vall%C3%A9e_des_Rois_Th%C3%A8bes_ouest%29_-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- File:Luxor temple9.JPG by Rémih (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/f/fc/Luxor_temple9.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Luxor\_Temple,\_Luxor,\_Egypt.jpg by Vyacheslav Argenberg (CC BY 4.0) — https://commons.wikimedia.org/wiki/File:Luxor_Temple,_Luxor,_Egypt.jpg
+- Egypt-3A-034\_-\_Karnak\_Temple\_(2217351312).jpg by Dennis G. Jarvis (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Egypt-3A-034_-_Karnak_Temple_(2217351312).jpg
+- Karnak\_Hypostyle\_Hall\_R05.jpg by Marc Ryckaert (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Karnak_Hypostyle_Hall_R05.jpg
+- File:Saq Horemheb 07.jpg by Neithsabes (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/7/78/Saq_Horemheb_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- File:Albert Kretschmer - Trachten der Völker (German book about historical clothing and costume 1906, originally published 1864) Ägyptisch Altertum Ancient Egyptian dress 574572-9200886 fullsize No known copyright.jpg by Albert Kretschmer (CC BY-SA 4.0) — https://upload.wikimedia.org/wikipedia/commons/a/ac/Albert_Kretschmer_-_Trachten_der_V%C3%B6lker_%28German_book_about_historical_clothing_and_costume_1906%2C_originally_published_1864%29_%C3%84gyptisch_Altertum_Ancient_Egyptian_dress_574572-9200886_fullsize_No_known_copyright.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- El\_Resbalon,\_Hieroglyphic\_Stairway\_1\_A11.jpg by Karl Herbert Mayer (CC BY 4.0) — https://commons.wikimedia.org/wiki/File:El_Resbalon,_Hieroglyphic_Stairway_1_A11.jpg
+- Views along the River Nile by Michael Gwyther-Jones (CC BY 2.0) — https://www.flickr.com/photos/12587661@N06/2658551967
+- Videos provided by Pexels (https://www.pexels.com) — Tito Zzzz, Frans van Heerden, Florin Capilnean, Musaddek Sayek, Muhammed Fatih Beki, Sveta Kiriukhina
+- Egypt by NASA Goddard Photo and Video (CC BY 2.0) — https://www.flickr.com/photos/24662369@N07/5635018418
+- File:Abydos KL 19-01 n75.jpg by Abydos\_Königsliste\_10.jpg: Olaf Tausch
+- P80801921-The British Museum by Gail Frederick (CC BY 2.0) — https://www.flickr.com/photos/71365354@N00/117839610
+- Ani\_LDM\_82\_87\_88.jpg by Buchsweiler (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Ani_LDM_82_87_88.jpg
+- Kiosk\_of\_Taharka\_column\_and\_the\_second\_pylon\_towards\_the\_Hypostyle\_Hall\_-\_Karnak\_Temple\_Complex\_(14024066580).jpg by Jorge Láscar from Melbourne, Australia (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Kiosk_of_Taharka_column_and_the_second_pylon_towards_the_Hypostyle_Hall_-_Karnak_Temple_Complex_(14024066580).jpg
+- Dendera\_Temple.jpg by Bernard Gagnon (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Dendera_Temple.jpg
+- ...Catacombsa.jpg by Bilal Detailz (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:...Catacombsa.jpg
+- Tomb of Ramses the 4th, Valley of the Kings by zolakoma (CC BY 2.0) — https://www.flickr.com/photos/15164743@N05/2795795061
+- File:Stela of Ramesses I with Seth.jpg by Sarah C. Murray (CC BY-SA 2.0) — https://upload.wikimedia.org/wikipedia/commons/c/c8/Stela_of_Ramesses_I_with_Seth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- GD-EG-Alex-MuséeNat068.JPG by Gérard Ducher (user:Néfermaât) (CC BY-SA 2.5) — https://commons.wikimedia.org/wiki/File:GD-EG-Alex-MuséeNat068.JPG
+- Coffin\_and\_mummy\_bed\_of\_Ity\_at\_Grand\_Egyptian\_Museum.jpg by LindyEgypt (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Coffin_and_mummy_bed_of_Ity_at_Grand_Egyptian_Museum.jpg
+- File:20191103 Cleopatra Mummy.jpg by WFan (CC BY-SA 4.0) — https://upload.wikimedia.org/wikipedia/commons/3/33/20191103_Cleopatra_Mummy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Egyptian mummy Smithsonian Museum Natural History Washington DC by watts\_photos (CC BY 2.0) — https://www.flickr.com/photos/126288307@N05/21860559246
+- Merenptah\_Israel\_Stele\_Cairo.jpg by Webscribe (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Merenptah_Israel_Stele_Cairo.jpg
+- Felucca\_on\_the\_Nile\_River\_Egypt,\_Captain\_Sinbad\_fixed\_the\_issue\_with\_the\_sail.jpg by The Eloquent Peasant (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Felucca_on_the_Nile_River_Egypt,_Captain_Sinbad_fixed_the_issue_with_the_sail.jpg
+- Prisoners\_of\_War,\_Abydos.jpg by Aidan McRae Thomson (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Prisoners_of_War,_Abydos.jpg
+- Templo\_funerario\_de\_Hatshepsut,\_Luxor,\_Egipto,\_2022-04-03,\_DD\_13.jpg by Diego Delso (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Templo_funerario_de_Hatshepsut,_Luxor,_Egipto,_2022-04-03,_DD_13.jpg
+- Ramsis,\_Aswan\_Governorate,\_Egypt\_-\_panoramio.jpg by youssef\_alam (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Ramsis,_Aswan_Governorate,_Egypt_-_panoramio.jpg
+- File:1964 bis 1968 wurde der kleine Tempel in Blöcke zerlegt und 200 Meter landeinwärts wieder aufgebaut. 05.jpg by Holger Uwe Schmitt (CC BY-SA 4.0) — https://upload.wikimedia.org/wikipedia/commons/8/8f/1964_bis_1968_wurde_der_kleine_Tempel_in_Bl%C3%B6cke_zerlegt_und_200_Meter_landeinw%C3%A4rts_wieder_aufgebaut._05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Exterior\_Details\_at\_Abu\_Simbel\_(III).jpg by isawnyu (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Exterior_Details_at_Abu_Simbel_(III).jpg
+- The Temple to Nefertari at Abu Simbel (III) by isawnyu (CC BY 2.0) — https://www.flickr.com/photos/34561917@N04/6962391515
+- File:Abu Simbel (420067640) (2).jpg by Denise Chan from Hong Kong, China (CC BY-SA 2.0) — https://upload.wikimedia.org/wikipedia/commons/a/a3/Abu_Simbel_%28420067640%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Egypt-10B-022\_-\_Great\_Temple\_of\_Rameses\_II\_(2216680889).jpg by Dennis G. Jarvis (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Egypt-10B-022_-_Great_Temple_of_Rameses_II_(2216680889).jpg
+- File:Abu Simbel Great Temple 02.jpg by Benjamin Inbar (CC BY-SA 4.0) — https://upload.wikimedia.org/wikipedia/commons/8/8c/Abu_Simbel_Great_Temple_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- File:Abu Simbel Temple 2022-01.jpg by Yasser.mahmoud (CC BY-SA 4.0) — https://upload.wikimedia.org/wikipedia/commons/2/24/Abu_Simbel_Temple_2022-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Ancient Temple Ruins by FullofTravel (CC BY 2.0) — https://www.flickr.com/photos/41070859@N06/6375762003
+- Excavations\_at\_Faras\_049.jpg by Tadeusz Biniewski (CC BY-SA 3.0 pl) — https://commons.wikimedia.org/wiki/File:Excavations_at_Faras_049.jpg
+- Esna\_Temple\_R01.jpg by Marc Ryckaert (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Esna_Temple_R01.jpg
+- Templo de Nefertari, Abu Simbel, Egipto, 2022-04-02, DD 153.jpg by Diego Delso (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Templo_de_Nefertari,_Abu_Simbel,_Egipto,_2022-04-02,_DD_153.jpg
+- File:Abu Simbel Temple 2024.jpg by Ahmedshoushan (CC BY-SA 4.0) — https://upload.wikimedia.org/wikipedia/commons/2/20/Abu_Simbel_Temple_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- File:Abu Simbel Temple 2025.jpg by Ahmedshoushan (CC BY-SA 4.0) — https://upload.wikimedia.org/wikipedia/commons/3/30/Abu_Simbel_Temple_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Great\_Rock-Cut\_Temple,\_Abou\_Simbel,\_Nubia\_(1890)\_-\_TIMEA.jpg (CC BY-SA 2.5) — https://commons.wikimedia.org/wiki/File:Great_Rock-Cut_Temple,_Abou_Simbel,_Nubia_(1890)_-_TIMEA.jpg
+- Columns\_in\_Karnak\_Temple\_,\_Luxor.JPG by Belmahdy (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Columns_in_Karnak_Temple_,_Luxor.JPG
+- Detail\_of\_the\_double\_row\_of\_columns\_with\_papyrus\_bundle\_capitals\_-\_The\_Court\_of\_Amonhotep\_III\_-\_Luxor\_Temple\_(14258437201).jpg by Jorge Láscar from Melbourne, Australia (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Detail_of_the_double_row_of_columns_with_papyrus_bundle_capitals_-_The_Court_of_Amonhotep_III_-_Luxor_Temple_(14258437201).jpg
+- Bark\_shrines\_of\_Seti\_II\_at\_the\_left\_of\_the\_entrance\_of\_the\_first\_pylon\_-\_Karnak\_Complex\_(14187549286).jpg by Jorge Láscar from Melbourne, Australia (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Bark_shrines_of_Seti_II_at_the_left_of_the_entrance_of_the_first_pylon_-_Karnak_Complex_(14187549286).jpg
+- Videos provided by Pexels (https://www.pexels.com) — Ted McDonnell, Alberto Capparelli, AXP Photography, Tito Zzzz
+- Bahria\_Town\_Karachi\_Egyptian\_Column.jpg by King Eliot (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Bahria_Town_Karachi_Egyptian_Column.jpg
+- At\_the\_Temple\_of\_Kom\_Ombo.jpg by Masgalal (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:At_the_Temple_of_Kom_Ombo.jpg
+- Luxor Temple by watchsmart (CC BY 2.0) — https://www.flickr.com/photos/7741046@N06/1423909816
+- Temple of Hatshepsut by \_jcthomas\_ (CC BY 2.0) — https://www.flickr.com/photos/8751402@N02/2508551148
+- Statues\_of\_Ramses\_II\_as\_Osiris\_(14024079430).jpg by Jorge Láscar from Melbourne, Australia (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Statues_of_Ramses_II_as_Osiris_(14024079430).jpg
+- File:1550 bis 1070 v. Chr. ca. wurde der Tempel von Luxor erbaut. 08.jpg by Holger Uwe Schmitt (CC BY-SA 4.0) — https://upload.wikimedia.org/wikipedia/commons/3/38/1550_bis_1070_v._Chr._ca._wurde_der_Tempel_von_Luxor_erbaut._08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Allée\_des\_Sphynx\_temple\_de\_Karnak\_à\_Louxor\_(145247669).jpg by fabgilfr (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Allée_des_Sphynx_temple_de_Karnak_à_Louxor_(145247669).jpg
+- File:2تمثال رمسيس الثانى في مدخل معبد الاقصر.jpg by Hesham Ebaid (CC BY-SA 4.0) — https://upload.wikimedia.org/wikipedia/commons/6/6e/2%D8%AA%D9%85%D8%AB%D8%A7%D9%84_%D8%B1%D9%85%D8%B3%D9%8A%D8%B3_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%89_%D9%81%D9%8A_%D9%85%D8%AF%D8%AE%D9%84_%D9%85%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%A7%D9%82%D8%B5%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Le temple de Debod (Madrid) by dalbera (CC BY 2.0) — https://www.flickr.com/photos/72746018@N00/4692426655
+- Thebes,\_Medinet\_Habu,\_Egypt,\_Temple\_of\_Ramesses\_III,\_Ancient\_Egypt,\_Guards.jpg by Vyacheslav Argenberg (CC BY 4.0) — https://commons.wikimedia.org/wiki/File:Thebes,_Medinet_Habu,_Egypt,_Temple_of_Ramesses_III,_Ancient_Egypt,_Guards.jpg
+- Videos provided by Pexels (https://www.pexels.com) — AXP Photography, Diego F. Parra, Muhammed Fatih Beki
+- Ramesses-Ptah-Sekhmet.jpg by Egyptian\_Museum\_-\_Statue\_in\_front\_of\_trio\_of\_figures.JPG: Daniel Mayer derivative work: AnnekeBart (talk) (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Ramesses-Ptah-Sekhmet.jpg
+- File:Berlin Neues Museum - sarcophage d'Hori.jpg by Neithsabes (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/f/f6/Berlin_Neues_Museum_-_sarcophage_d%27Hori.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- File:Diciannovesima dinastia, regno di Seth II, iyri, gran sacerdote di ptah, 1200-1194 ac..JPG by Sailko (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/6/68/Diciannovesima_dinastia%2C_regno_di_Seth_II%2C_iyri%2C_gran_sacerdote_di_ptah%2C_1200-1194_ac..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- File:Stelae of a High Priest of Ptah with the cartouches of Cleopatra and Caesarion, Provenance Unknown.jpg by SpeakingArch (CC BY-SA 4.0) — https://upload.wikimedia.org/wikipedia/commons/7/71/Stelae_of_a_High_Priest_of_Ptah_with_the_cartouches_of_Cleopatra_and_Caesarion%2C_Provenance_Unknown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- File:Ushabti Ankh-hapi Bologna.JPG by Khruner (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/2/20/Ushabti_Ankh-hapi_Bologna.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- File:Ägyptisches Museum Berlin 165.jpg by Einsamer Schütze (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/5/52/%C3%84gyptisches_Museum_Berlin_165.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Videos provided by Pexels (https://www.pexels.com) — Atman Bouba, Salaheddine Es-sellak, ClickerHappy
+- Asiatic\_Prisoners,\_Abu\_Simbel.jpg by Aidan McRae Thomson (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Asiatic_Prisoners,_Abu_Simbel.jpg
+- KhonsuTemple-Karnak-Sekhmet-2.jpg by Asavaa (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:KhonsuTemple-Karnak-Sekhmet-2.jpg
+- File:Beit el-Wali 30a.jpg by Olaf Tausch (CC BY 3.0) — https://upload.wikimedia.org/wikipedia/commons/0/01/Beit_el-Wali_30a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Temple of Beit el-Wali, a rock-cut temple in Nubia built by Pharaoh Ramesses II and dedicated to the deities of Amun-Re, Re-Horakhti, Khnum and Anuket, New Kalabsha, Lake Nasser, Egypt by Following Hadrian (CC BY-SA 2.0) — https://www.flickr.com/photos/41523983@N08/51887601666
+- Temple of Beit el-Wali, a rock-cut temple in Nubia built by Pharaoh Ramesses II and dedicated to the deities of Amun-Re, Re-Horakhti, Khnum and Anuket, New Kalabsha, Lake Nasser, Egypt by Following Hadrian (CC BY-SA 2.0) — https://www.flickr.com/photos/41523983@N08/51886639077
+- Victory Stela of Seti I & Temple of Beit el-Wali, a rock-cut temple in Nubia built by Pharaoh Ramesses II and dedicated to the deities of Amun-Re, Re-Horakhti, Khnum and Anuket, New Kalabsha, Lake Nasser, Egypt by Following Hadrian (CC BY-SA 2.0) — https://www.flickr.com/photos/41523983@N08/51882588265
+- Templo\_de\_Ramsés\_II,\_Abu\_Simbel,\_Egipto,\_2022-04-02,\_DD\_74-76\_HDR.jpg by Diego Delso (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Templo_de_Ramsés_II,_Abu_Simbel,_Egipto,_2022-04-02,_DD_74-76_HDR.jpg
+- Wall Painting of Temple of Beit El-Wali (Plaster Cast), which Ramses II Constructed in Nubia - British Museum by Andres Rueda (CC BY 2.0) — https://commons.wikimedia.org/w/index.php?curid=19028204
+- Beit\_el-Wali\_66.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Beit_el-Wali_66.jpg
+- Temple of Ramesses II, Abu Simbel by Son of Groucho (CC BY 2.0) — https://www.flickr.com/photos/23401669@N00/1053228546
+- Statue\_of\_Ramesses\_II\_with\_his\_daughter,\_Princess\_Bint-Anta\_between\_his\_legs\_flanks\_the\_second\_pylon\_(14230881933).jpg by Jorge Láscar from Melbourne, Australia (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Statue_of_Ramesses_II_with_his_daughter,_Princess_Bint-Anta_between_his_legs_flanks_the_second_pylon_(14230881933).jpg
+- Prince\_Khaemwaset\_behind\_Ramesses\_III\_in\_Tomb\_QV44.jpg by Rodolfo Valverde (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Prince_Khaemwaset_behind_Ramesses_III_in_Tomb_QV44.jpg
+- Ramses II and The Colonnade of Amenophis III (14259621702).jpg by Jorge Láscar from Melbourne, Australia (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Ramses_II_and_The_Colonnade_of_Amenophis_III_(14259621702).jpg
+- Videos provided by Pexels (https://www.pexels.com) — Roman Saienko, Santanu Upadhyay
+- Karnak Temple by andrea.prave (CC BY 2.0) — https://www.flickr.com/photos/24866547@N02/2826261362
+- File:AshmuneinMerenptahGate.jpg by Roland Unger (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/c/c5/AshmuneinMerenptahGate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Luxor,\_Tal\_der\_Könige\_(1995,\_860x605).jpg by Fotograf/Photographer: Peter J. Bubenik (1995) (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Luxor,_Tal_der_Könige_(1995,_860x605).jpg
+- Hycsos Sphinx by Boston Public Library (CC BY 2.0) — https://www.flickr.com/photos/24029425@N06/2468310353
+- Mask\_of\_Amenemope1.jpg by tutincommon (John Campana) (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Mask_of_Amenemope1.jpg
+- File:Merenptah statue base Florence.JPG by Khruner (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/2/2a/Merenptah_statue_base_Florence.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- The 14 columns of the The Colonnade of Amenhotep III - Luxor Temple by Jorge Lascar (CC BY 2.0) — https://www.flickr.com/photos/8721758@N06/14075132558
+- Videos provided by Pexels (https://www.pexels.com) — Muhammed Fatih Beki
+- File:Deir el-Medina, Luxor, 3 Jan 2011 - panoramio.jpg by anagh (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/b/b2/Deir_el-Medina%2C_Luxor%2C_3_Jan_2011_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Turin\_statue\_of\_Seti\_II.jpg by Roberto Venturini (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Turin_statue_of_Seti_II.jpg
+- File:Azulejo de Seti II (British Museum).jpg by Jl FilpoC (CC BY-SA 4.0) — https://upload.wikimedia.org/wikipedia/commons/3/39/Azulejo_de_Seti_II_%28British_Museum%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- File:Karnak temple 9453.JPG by Hedwig Storch (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/2/2a/Karnak_temple_9453.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Three Niches in the Chapel of Seti II. by zolakoma (CC BY 2.0) — https://www.flickr.com/photos/15164743@N05/2859220609
+- Seti\_II\_bust\_Florence.JPG by Khruner (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Seti_II_bust_Florence.JPG
+- KV17,\_the\_tomb\_of\_Pharaoh\_Seti\_I\_of\_the\_Nineteenth\_Dynasty,\_Valley\_of\_the\_Kings,\_Egypt\_(49845801903).jpg by Carole Raddato from Frankfurt, Germany (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:KV17,_the_tomb_of_Pharaoh_Seti_I_of_the_Nineteenth_Dynasty,_Valley_of_the_Kings,_Egypt_(49845801903).jpg
+- Ancient Egyptian Columns by M1key.me (CC BY 2.0) — https://www.flickr.com/photos/91418149@N03/19160205193
+- Wall reliefs from KV15 Seti II’s tomb.jpg by Tobeytravels (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Wall_reliefs_from_KV15_Seti_II’s_tomb.jpg
+- Videos provided by Pexels (https://www.pexels.com) — Maxim Pat, Mert Çelik
+- The niched 'Palace facade' of a Meidum mastaba by HannahPethen (CC BY-SA 2.0) — https://www.flickr.com/photos/75558748@N05/6797864988
+- Royal\_couple-MAHG\_12440-IMG\_9577-detail.JPG by Rama (CC BY-SA 3.0 fr) — https://commons.wikimedia.org/wiki/File:Royal_couple-MAHG_12440-IMG_9577-detail.JPG
+- King Amenhotep II and Queen Tiye by Mark Fischer (CC BY-SA 2.0) — https://www.flickr.com/photos/80854685@N08/24664117846
+- Entrance\_Tomb\_Inscription--Right\_and\_Far\_Right\_side--from\_Harkhuf’s\_tomb.jpg by Tobeytravels (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Entrance_Tomb_Inscription--Right_and_Far_Right_side--from_Harkhuf’s_tomb.jpg
+- Videos provided by Pexels (https://www.pexels.com) — Alexey Demidov
+- Great Sand Sea - Desert by www.alfieianni.com (CC BY 2.0) — https://www.flickr.com/photos/90325628@N00/2760282525
+- The Rhythm of the Egyptian Street Market.jpg by Dodo923 (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:The_Rhythm_of_the_Egyptian_Street_Market.jpg
+- Deir\_el-Bahari\_egypt.jpg by Myousry6666 (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Deir_el-Bahari_egypt.jpg
+- Corridor\_of\_Sphinxes\_leading\_to\_the\_first\_pylon\_-\_Karnak-\_The\_largest\_ancient\_religious\_site\_of\_the\_world\_(14024051069).jpg by Jorge Láscar from Melbourne, Australia (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Corridor_of_Sphinxes_leading_to_the_first_pylon_-_Karnak-_The_largest_ancient_religious_site_of_the_world_(14024051069).jpg
+- The Temple of the Birth of Isis at Dendera (II) by isawnyu (CC BY 2.0) — https://www.flickr.com/photos/34561917@N04/8408810364
+- 006\_Dune\_45\_in\_Sossusvlei\_at\_sunrise\_Photo\_by\_Giles\_Laurent.jpg by Giles Laurent (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:006_Dune_45_in_Sossusvlei_at_sunrise_Photo_by_Giles_Laurent.jpg
+- The Book of the Dead \#2 by mckaysavage (CC BY 2.0) — https://www.flickr.com/photos/56796376@N00/5276862967
+- Videos provided by Pexels (https://www.pexels.com) — hamdi Films, LayG Traveller, Boris Hamer
+- File:Deir el-Medina, Luxor, 3 Jan 2011 - panoramio (3).jpg by anagh (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/5/53/Deir_el-Medina%2C_Luxor%2C_3_Jan_2011_-_panoramio_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- File:Deir el-Medina-02-Tempel von oben-Ptolemaeer-Zeit-2.JH-1982-gje.jpg by Gerd Eichmann (CC BY-SA 4.0) — https://upload.wikimedia.org/wikipedia/commons/c/c4/Deir_el-Medina-02-Tempel_von_oben-Ptolemaeer-Zeit-2.JH-1982-gje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- valley of the kings IR by Ndecam (CC BY 2.0) — https://www.flickr.com/photos/37035967@N07/6633740089
+- File:+Deir el-Medina - Das Dorf der Künstler und Handwerker. 03.jpg by Holger Uwe Schmitt (CC BY-SA 4.0) — https://upload.wikimedia.org/wikipedia/commons/6/62/%2BDeir_el-Medina_-_Das_Dorf_der_K%C3%BCnstler_und_Handwerker._03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Ptolemaic Temple Reliefs at Deir el-Medina (XVIII) by isawnyu (CC BY 2.0) — https://www.flickr.com/photos/34561917@N04/8253422784
+- Madaan-saleh.jpg by رومان (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Madaan-saleh.jpg
+- File:Deir el-Medina, Luxor, 3 Jan 2011 - panoramio (1).jpg by anagh (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/1/14/Deir_el-Medina%2C_Luxor%2C_3_Jan_2011_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- File:Deir el-Medina, Luxor, 3 Jan 2011 - panoramio (2).jpg by anagh (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/8/8d/Deir_el-Medina%2C_Luxor%2C_3_Jan_2011_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Panneau\_Direction\_Queens\_Valley\_Deir\_El\_Medina\_-\_Louxor\_(EG)\_-\_2025-12-11\_-\_2.jpg by Chabe01 (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Panneau_Direction_Queens_Valley_Deir_El_Medina_-_Louxor_(EG)_-_2025-12-11_-_2.jpg
+- File:Deir el-Medina, Luxor, 3 Jan 2011 - panoramio (5).jpg by anagh (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/8/85/Deir_el-Medina%2C_Luxor%2C_3_Jan_2011_-_panoramio_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Burial\_chamber\_in\_tomb\_of\_Ramses\_V\_VI\_in\_Valley\_of\_the\_Kings\_West\_Bank\_Luxor\_Egypt.jpg by Tim Adams (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Burial_chamber_in_tomb_of_Ramses_V_VI_in_Valley_of_the_Kings_West_Bank_Luxor_Egypt.jpg
+- File:Deir el-Medina, Luxor, 3 Jan 2011 - panoramio (7).jpg by anagh (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/5/5d/Deir_el-Medina%2C_Luxor%2C_3_Jan_2011_-_panoramio_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- File:Deir el-Medina, Luxor, 3 Jan 2011 - panoramio (8).jpg by anagh (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/a/ab/Deir_el-Medina%2C_Luxor%2C_3_Jan_2011_-_panoramio_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- File:Deir el-Medina-04-Totengraeberstadt von oben-1982-gje.jpg by Gerd Eichmann (CC BY-SA 4.0) — https://upload.wikimedia.org/wikipedia/commons/2/25/Deir_el-Medina-04-Totengraeberstadt_von_oben-1982-gje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- File:Deir el-Medina-06-Totengraeberstadt von oben-1982-gje.jpg by Gerd Eichmann (CC BY-SA 4.0) — https://upload.wikimedia.org/wikipedia/commons/7/7b/Deir_el-Medina-06-Totengraeberstadt_von_oben-1982-gje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- File:Deir el-Medina ruins (2009a).jpg by Andrew® (CC BY 2.0) — https://upload.wikimedia.org/wikipedia/commons/3/35/Deir_el-Medina_ruins_%282009a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- +Tempel\_der\_Arbeitersiedlung\_Deir\_el-Medina.\_06.jpg by Holger Uwe Schmitt (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:+Tempel_der_Arbeitersiedlung_Deir_el-Medina._06.jpg
+- All\_Gizah\_Pyramids.jpg by Ricardo Liberato (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg
+- File:180 Jahre hat es gedauert bis Der Edfu Tempel fertig gebaut war. 03.jpg by Holger Uwe Schmitt (CC BY-SA 4.0) — https://upload.wikimedia.org/wikipedia/commons/e/e3/180_Jahre_hat_es_gedauert_bis_Der_Edfu_Tempel_fertig_gebaut_war._03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- File:DraAbuNagaSite.jpg by Roland Unger (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/2/22/DraAbuNagaSite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Ägypten 1999 (463) Theben West: Medinet Habu by Rüdiger Stehn (CC BY-SA 2.0) — https://www.flickr.com/photos/69570948@N04/30825501746
+- File:Smashed sarcophagus of Ramesses VI in 2023.jpg by Fabio Achili (CC BY 2.0) — https://upload.wikimedia.org/wikipedia/commons/1/1a/Smashed_sarcophagus_of_Ramesses_VI_in_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- File:Statue of Ramesses VI with a Libyan captive 2022.jpg by Вера Заварицкая/Vera Zavaritskaya (CC BY-SA 4.0) — https://upload.wikimedia.org/wikipedia/commons/4/45/Statue_of_Ramesses_VI_with_a_Libyan_captive_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- File:Dhamar 1987 06.jpg by LBM1948 (CC BY-SA 4.0) — https://upload.wikimedia.org/wikipedia/commons/4/46/Dhamar_1987_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Grain Market by D-Stanley (CC BY 2.0) — https://www.flickr.com/photos/79721788@N00/8383370757
+- Abu\_Simbel\_main\_temple.jpg by Pepaserbio (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Abu_Simbel_main_temple.jpg
+- Abu\_simbel\_holy\_of\_holies\_قدس\_الاقداس\_بمعبد\_ابو\_سمبل.jpg by Ahmed Emad Hamdy (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Abu_simbel_holy_of_holies_قدس_الاقداس_بمعبد_ابو_سمبل.jpg
+- Tumba de Ramsés V y de Ramsés VI, Valle de las Reyes, Luxor, Egipto, 2022-04-03, DD 69.jpg by Diego Delso (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Tumba_de_Ramsés_V_y_de_Ramsés_VI,_Valle_de_las_Reyes,_Luxor,_Egipto,_2022-04-03,_DD_69.jpg
+- Videos provided by Pexels (https://www.pexels.com) — DANIELA LAURA GONZALEZ, cottonbro studio
+- Relief\_of\_Mentuemhat\_approaching\_Anubis.jpg by Rebecca Partington (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Relief_of_Mentuemhat_approaching_Anubis.jpg
+- AbbottPapyrus-BritishMuseum-August21-08.jpg (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:AbbottPapyrus-BritishMuseum-August21-08.jpg
+- Egypt-3A-045\_-\_Kiosk\_of\_Taharqa\_(2217352406).jpg by Dennis G. Jarvis (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Egypt-3A-045_-_Kiosk_of_Taharqa_(2217352406).jpg
+- File:Deir el-Medina, Luxor, 3 Jan 2011 - panoramio (6).jpg by anagh (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/3/3a/Deir_el-Medina%2C_Luxor%2C_3_Jan_2011_-_panoramio_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- Lebanon, Baalbek, Ancient temple complex of Roman Heliopolis, Roman columns.jpg by Vyacheslav Argenberg (CC BY 4.0) — https://commons.wikimedia.org/wiki/File:Lebanon,_Baalbek,_Ancient_temple_complex_of_Roman_Heliopolis,_Roman_columns.jpg
+- A\_potter\_making\_pots\_on\_the\_potters\_wheel.jpg by VKeem (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:A_potter_making_pots_on_the_potters_wheel.jpg
+- Videos provided by Pexels (https://www.pexels.com) — BOB DK, AXP Photography, Yan Krukau
