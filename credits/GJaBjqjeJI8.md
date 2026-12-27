@@ -1,0 +1,227 @@
+# Image credits — The Great Temples of Ancient Egypt \| Sleepy History to Fall Asleep To
+
+Video: https://www.youtube.com/watch?v=GJaBjqjeJI8
+
+Every work below appears in the video and is used under the licence shown (title, author, licence, source). Licence texts: https://creativecommons.org/licenses/
+
+- Videos provided by Pexels (https://www.pexels.com) — BOB DK, D Ar, Blanka OG, Артём Старшинов, Florian Delée, Engin Akyurt
+- Deir el-Bahari 01.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Deir_el-Bahari_01.jpg
+- Mentuhotep-Tempel 01.JPG by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Mentuhotep-Tempel_01.JPG
+- Cabeza de Mentuhotep II (British Museum).jpg by Jl FilpoC (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Cabeza_de_Mentuhotep_II_(British_Museum).jpg
+- Topographical survey of Thebes, Tapé, Thaba, or Diospolis Magna - by I. G. Wilkinson esq. ; engraved by Ja.s Neele - btv1b531194654 (6 of 6).jpg by Wilkinson, John Gardner (1797-1875). Cartographe Neele, J.18..-18.. (graveur). Graveur (Public domain) — https://commons.wikimedia.org/wiki/File:Topographical_survey_of_Thebes,_Tapé,_Thaba,_or_Diospolis_Magna_-_by_I._G._Wilkinson_esq._;_engraved_by_Ja.s_Neele_-_btv1b531194654_(6_of_6).jpg
+- Egypt, Luxor, Djeser-Djeseru, Hatshepsut's Temple at Deir el-Bahri - panoramio (1).jpg by Alx R (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Egypt,_Luxor,_Djeser-Djeseru,_Hatshepsut's_Temple_at_Deir_el-Bahri_-_panoramio_(1).jpg
+- Mentuhotep-Tempel 06.JPG by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Mentuhotep-Tempel_06.JPG
+- Temple-montouhotep.jpg by Edmond Fatio \[1\] (Public domain) — https://commons.wikimedia.org/wiki/File:Temple-montouhotep.jpg
+- Mentuhotep-Tempel 04.JPG by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Mentuhotep-Tempel_04.JPG
+- Hatschepsut-Tempel-06-links Mentuhotep-Tempel-11.Dyn-1982-gje.jpg by Gerd Eichmann (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Hatschepsut-Tempel-06-links_Mentuhotep-Tempel-11.Dyn-1982-gje.jpg
+- Flickr - archer10 (Dennis) - Egypt-4B-038.jpg by Dennis G. Jarvis (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Flickr_-_archer10_(Dennis)_-_Egypt-4B-038.jpg
+- Bab el-Hosan 1924.jpg by Herbert Eustis Winlock (Public domain) — https://commons.wikimedia.org/wiki/File:Bab_el-Hosan_1924.jpg
+- Ägyptisches Museum Kairo 2016-03-29 Mentuhotep 02.jpg by Djehouty (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Ägyptisches_Museum_Kairo_2016-03-29_Mentuhotep_02.jpg
+- Hatshepsut temple28.JPG by Rémih (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Hatshepsut_temple28.JPG
+- Statue of Nebhepetre Mentuhotep II in the Jubilee Garment MET DT11494.jpg by unknown author (CC0) — https://commons.wikimedia.org/wiki/File:Statue_of_Nebhepetre_Mentuhotep_II_in_the_Jubilee_Garment_MET_DT11494.jpg
+- Statue of Nebhepetre Mentuhotep II in the Jubilee Garment MET DP302397.jpg by unknown author (CC0) — https://commons.wikimedia.org/wiki/File:Statue_of_Nebhepetre_Mentuhotep_II_in_the_Jubilee_Garment_MET_DP302397.jpg
+- Amuletic Knot MET DP115760.jpg by unknown author (CC0) — https://commons.wikimedia.org/wiki/File:Amuletic_Knot_MET_DP115760.jpg
+- Bowl of Grapes and Figs MET 27.3.418.jpg by unknown author (CC0) — https://commons.wikimedia.org/wiki/File:Bowl_of_Grapes_and_Figs_MET_27.3.418.jpg
+- Bab el-Hosan.JPG by Didia (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Bab_el-Hosan.JPG
+- MentuhotepII-HallofAltar-2.JPG by Edouard Naville (1844-1926) (Public domain) — https://commons.wikimedia.org/wiki/File:MentuhotepII-HallofAltar-2.JPG
+- MentuhotepTemple-RockCutShrine.JPG by Edouard Naville (1844-1926) (Public domain) — https://commons.wikimedia.org/wiki/File:MentuhotepTemple-RockCutShrine.JPG
+- Kemsit sarcophagus.jpg by Edouard Naville (Public domain) — https://commons.wikimedia.org/wiki/File:Kemsit_sarcophagus.jpg
+- Sarcophagus of kauit-3.jpg by Clemens Schmillen (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Sarcophagus_of_kauit-3.jpg
+- Hathor-shrine-D.JPG by Henry Edouard Naville (1844-1926) (Public domain) — https://commons.wikimedia.org/wiki/File:Hathor-shrine-D.JPG
+- Deir el-Bahari 34.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Deir_el-Bahari_34.jpg
+- Hathor-shrine-E.JPG by Henry Edouard Naville (1844-1926) (Public domain) — https://commons.wikimedia.org/wiki/File:Hathor-shrine-E.JPG
+- Hathor-shrine-C.JPG by Henry Edouard Naville (1844-1926) (Public domain) — https://commons.wikimedia.org/wiki/File:Hathor-shrine-C.JPG
+- "Millionenjahrhaus" - Totentempel der Hatshepsut. 03.jpg by Holger Uwe Schmitt (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:"Millionenjahrhaus"_-_Totentempel_der_Hatshepsut._03.jpg
+- Deir El Bahari - Hatshepsut, New Kingdom - panoramio.jpg by Flemming Ubbesen (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Deir_El_Bahari_-_Hatshepsut,_New_Kingdom_-_panoramio.jpg
+- Portrait block statue of Senenmut and Nefrura 04.jpg by ArchaiOptix (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Portrait_block_statue_of_Senenmut_and_Nefrura_04.jpg
+- Head from a Statue of King Amenhotep I MET DP115770.jpg by unknown author (CC0) — https://commons.wikimedia.org/wiki/File:Head_from_a_Statue_of_King_Amenhotep_I_MET_DP115770.jpg
+- Al-Deir Al-Bahari Temple 90.jpg by Cecioka (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Al-Deir_Al-Bahari_Temple_90.jpg
+- Al-Deir Al-Bahari Temple 02.jpg by Cecioka (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Al-Deir_Al-Bahari_Temple_02.jpg
+- Aerial Views of Luxor No 4..JPG by Badics (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Aerial_Views_of_Luxor_No_4..JPG
+- Der Tempel der Hatschepsut 1986.jpg by Christian-wittmann-1964 (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Der_Tempel_der_Hatschepsut_1986.jpg
+- Abosenbel egypt 00 (20).jpg by Ahmedsalahemam (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Abosenbel_egypt_00_(20).jpg
+- "Millionenjahrhaus" - Totentempel der Hatshepsut. 05.jpg by Holger Uwe Schmitt (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:"Millionenjahrhaus"_-_Totentempel_der_Hatshepsut._05.jpg
+- Mortuary Temple of Hatshepsut 2022 02.jpg by Onceinawhile (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Mortuary_Temple_of_Hatshepsut_2022_02.jpg
+- Temple of Deir-El-Bahari, depicting birth of Hatshepsu Wellcome M0002690.jpg by unknown author (CC BY 4.0) — https://commons.wikimedia.org/wiki/File:Temple_of_Deir-El-Bahari,_depicting_birth_of_Hatshepsu_Wellcome_M0002690.jpg
+- By ovedc - Egyptian Museum (Cairo) - 123.jpg by Ovedc (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:By_ovedc_-_Egyptian_Museum_(Cairo)_-_123.jpg
+- By ovedc - Temple of Hatshepsut - 57.jpg by Ovedc (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:By_ovedc_-_Temple_of_Hatshepsut_-_57.jpg
+- Anubis Chapel, Mortuary Temple of Hatshepsut, Luxor, LG, EGY (48010599421) (Top).jpg by Warren LeMay from Chicago, IL, United States (CC0) — https://commons.wikimedia.org/wiki/File:Anubis_Chapel,_Mortuary_Temple_of_Hatshepsut,_Luxor,_LG,_EGY_(48010599421)_(Top).jpg
+- Al-Deir Al-Bahari Temple 26.jpg by Cecioka (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Al-Deir_Al-Bahari_Temple_26.jpg
+- Deir-El-Bahri, Temple of Hatshepsut (9794923745).jpg by Gary Todd from Xinzheng, China (CC0) — https://commons.wikimedia.org/wiki/File:Deir-El-Bahri,_Temple_of_Hatshepsut_(9794923745).jpg
+- Temple of Hatshepsut 2012 02.JPG by Taranis-iuppiter (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Temple_of_Hatshepsut_2012_02.JPG
+- Deir el-bahri temples.jpg by Chipdawes at English Wikipedia (Public domain) — https://commons.wikimedia.org/wiki/File:Deir_el-bahri_temples.jpg
+- Hatshepsut temple25.JPG by Rémih (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Hatshepsut_temple25.JPG
+- Totentempel Hatschepsut Heiligtum Amun-Re 07.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Totentempel_Hatschepsut_Heiligtum_Amun-Re_07.jpg
+- S10.08 Deir-El-Bahari, image 9932.jpg by William Henry Goodyear, Joseph Hawkes, and John McKecknie (No restrictions) — https://commons.wikimedia.org/wiki/File:S10.08_Deir-El-Bahari,_image_9932.jpg
+- Flickr - Gaspa - Tempio di Hatshepsut, ala sinistra (1).jpg by Francesco Gasparetti from Senigallia, Italy (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Tempio_di_Hatshepsut,_ala_sinistra_(1).jpg
+- Al-Deir Al-Bahari Temple 43.jpg by Cecioka (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Al-Deir_Al-Bahari_Temple_43.jpg
+- Al-Deir Al-Bahari Temple 117.jpg by Cecioka (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Al-Deir_Al-Bahari_Temple_117.jpg
+- Coffin of Nesykhonsu, about 976-889 BC, Thebes, Third Intermediate Period, late Dynasty 21 to early Dynasty 22, gessoed and painted sycamore fig - Cleveland Museum of Art - DSC08773.JPG by Daderot (CC0) — https://commons.wikimedia.org/wiki/File:Coffin_of_Nesykhonsu,_about_976-889_BC,_Thebes,_Third_Intermediate_Period,_late_Dynasty_21_to_early_Dynasty_22,_gessoed_and_painted_sycamore_fig_-_Cleveland_Museum_of_Art_-_DSC08773.JPG
+- DB320 Tomb.jpg by Keith Hazell (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:DB320_Tomb.jpg
+- Die Gartenlaube (1886) b 764.jpg by various (Public domain) — https://commons.wikimedia.org/wiki/File:Die_Gartenlaube_(1886)_b_764.jpg
+- Édouard Naville ca. 1917.jpg by Author of book: Camden M. Coburn. (Public domain) — https://commons.wikimedia.org/wiki/File:Édouard_Naville_ca._1917.jpg
+- Winlock - Temple of Mentuhotep III b.jpg by Herbert Eustis Winlock (Public domain) — https://commons.wikimedia.org/wiki/File:Winlock_-_Temple_of_Mentuhotep_III_b.jpg
+- By ovedc - Temple of Hatshepsut - 07.jpg by Ovedc (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:By_ovedc_-_Temple_of_Hatshepsut_-_07.jpg
+- 15 Jahre brauchte es bis der Totentempel für Hatsepsut fertiggestellt war. 10.jpg by Holger Uwe Schmitt (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:15_Jahre_brauchte_es_bis_der_Totentempel_für_Hatsepsut_fertiggestellt_war._10.jpg
+- Al-Deir Al-Bahari Temple 106.jpg by Cecioka (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Al-Deir_Al-Bahari_Temple_106.jpg
+- Imhotep statuette, bronze - Museo Egizio, Turin C 112 p02.jpg by unknown author (CC0) — https://commons.wikimedia.org/wiki/File:Imhotep_statuette,_bronze_-_Museo_Egizio,_Turin_C_112_p02.jpg
+- By ovedc - Temple of Hatshepsut - 56.jpg by Ovedc (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:By_ovedc_-_Temple_of_Hatshepsut_-_56.jpg
+- 20111106 Egypt 0879 Thebes Deir el-Bahri.jpg by Dan Lundberg (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:20111106_Egypt_0879_Thebes_Deir_el-Bahri.jpg
+- Al-Deir Al-Bahari Temple 19.jpg by Cecioka (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Al-Deir_Al-Bahari_Temple_19.jpg
+- 19960300-erased pharao aegypt.png by Kl833x9 (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:19960300-erased_pharao_aegypt.png
+- Upper part of a statue of Thutmose III MET 07.230.3 11.jpg by unknown author (CC0) — https://commons.wikimedia.org/wiki/File:Upper_part_of_a_statue_of_Thutmose_III_MET_07.230.3_11.jpg
+- Flickr - Gaspa - Tempio di Hatshepsut, ingresso (2).jpg by Francesco Gasparetti from Senigallia, Italy (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Tempio_di_Hatshepsut,_ingresso_(2).jpg
+- Al-Deir Al-Bahari Temple 122.jpg by Cecioka (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Al-Deir_Al-Bahari_Temple_122.jpg
+- Al-Deir Al-Bahari Temple 121.jpg by Cecioka (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Al-Deir_Al-Bahari_Temple_121.jpg
+- By ovedc - Temple of Hatshepsut - 19.jpg by Ovedc (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:By_ovedc_-_Temple_of_Hatshepsut_-_19.jpg
+- Bristol Museum Egyptian sarcophagi.jpg by NotFromUtrecht (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Bristol_Museum_Egyptian_sarcophagi.jpg
+- Luxor (119 of 273).jpg by Abdelazizibrahim92 (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Luxor_(119_of_273).jpg
+- Alig Deir el Bahri Egypt 309.jpg by Aligatorek (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Alig_Deir_el_Bahri_Egypt_309.jpg
+- Flickr - archer10 (Dennis) - Egypt-9B-042.jpg by Dennis G. Jarvis (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Flickr_-_archer10_(Dennis)_-_Egypt-9B-042.jpg
+- Head of Thutmose III MET 66.99.22-acc.jpg by unknown author (CC0) — https://commons.wikimedia.org/wiki/File:Head_of_Thutmose_III_MET_66.99.22-acc.jpg
+- Egypt-9B-007 - Site of Temples & Tomb (2217442916).jpg by Dennis G. Jarvis (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Egypt-9B-007_-_Site_of_Temples_&_Tomb_(2217442916).jpg
+- Statue of Amenhotep II from Karnak - red granite - Luxor Museum.jpg by Marsupium (CC BY 4.0) — https://commons.wikimedia.org/wiki/File:Statue_of_Amenhotep_II_from_Karnak_-_red_granite_-_Luxor_Museum.jpg
+- State chariot of Thutmose IV, 18th dynasty; National Museum of Egyptian Civilization, Cairo (3) (52087080021).jpg by Richard Mortel from Riyadh, Saudi Arabia (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:State_chariot_of_Thutmose_IV,_18th_dynasty;_National_Museum_of_Egyptian_Civilization,_Cairo_(3)_(52087080021).jpg
+- Egipto, 1882 "Ruinas del templo de amada en Nubia" (21648338696).jpg by Fondo Antiguo de la Biblioteca de la Universidad de Sevilla from Sevilla, España (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Egipto,_1882_"Ruinas_del_templo_de_amada_en_Nubia"_(21648338696).jpg
+- Edward Lear - Amada, 7-10 am, 12 February 1867 (420) - Google Art Project.jpg by Edward Lear (Public domain) — https://commons.wikimedia.org/wiki/File:Edward_Lear_-_Amada,_7-10_am,_12_February_1867_(420)_-_Google_Art_Project.jpg
+- Amada - Allan John H - 1843.jpg by John Harrison Allan (Public domain) — https://commons.wikimedia.org/wiki/File:Amada_-_Allan_John_H_-_1843.jpg
+- Amada - Temple founded by Tuthmosis III end Amenophis II of the XVIIIth dynasty.jpg by UNESCO (CC BY-SA 3.0 igo) — https://commons.wikimedia.org/wiki/File:Amada_-_Temple_founded_by_Tuthmosis_III_end_Amenophis_II_of_the_XVIIIth_dynasty.jpg
+- Egypt-9B-034 (2216650897).jpg by Dennis G. Jarvis (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Egypt-9B-034_(2216650897).jpg
+- Hercules Brabazon-Brabazon - Amada - Brabazon-Brabazon-82983.jpg by Creator:Hercules Brabazon-Brabazon (Public domain) — https://commons.wikimedia.org/wiki/File:Hercules_Brabazon-Brabazon_-_Amada_-_Brabazon-Brabazon-82983.jpg
+- Flickr - archer10 (Dennis) - Egypt-9B-036.jpg by Dennis G. Jarvis (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Flickr_-_archer10_(Dennis)_-_Egypt-9B-036.jpg
+- Amada - interior detail of Thutmose III with natural spotlight.jpg by CommonMerganser (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Amada_-_interior_detail_of_Thutmose_III_with_natural_spotlight.jpg
+- Flickr - archer10 (Dennis) - Egypt-9B-033 - Amun-Ra.jpg by Dennis G. Jarvis (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Flickr_-_archer10_(Dennis)_-_Egypt-9B-033_-_Amun-Ra.jpg
+- Egypt-9B-016 - Temple of Amada (2216649931).jpg by Dennis G. Jarvis (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Egypt-9B-016_-_Temple_of_Amada_(2216649931).jpg
+- Neues Reich. Dynastie XVIII. Tempel von Amada (NYPL b14291191-38234).jpg by Scan by NYPL (Public domain) — https://commons.wikimedia.org/wiki/File:Neues_Reich._Dynastie_XVIII._Tempel_von_Amada_(NYPL_b14291191-38234).jpg
+- Amada ( 110 miles south of Aswan, left bank ). Temple founded by Tuthmosis III.jpg by UNESCO (CC BY-SA 3.0 igo) — https://commons.wikimedia.org/wiki/File:Amada_(_110_miles_south_of_Aswan,_left_bank_)._Temple_founded_by_Tuthmosis_III.jpg
+- Amada Front.JPG by Einsamer Schütze (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Amada_Front.JPG
+- Flickr - archer10 (Dennis) - Egypt-9B-040.jpg by Dennis G. Jarvis (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Flickr_-_archer10_(Dennis)_-_Egypt-9B-040.jpg
+- Amada, Temple MET DP243797.jpg by John Beasley Greene (CC0) — https://commons.wikimedia.org/wiki/File:Amada,_Temple_MET_DP243797.jpg
+- Edward Lear - Amada, 7-25 am, 12 February 1867 (422) - Google Art Project.jpg by Edward Lear (Public domain) — https://commons.wikimedia.org/wiki/File:Edward_Lear_-_Amada,_7-25_am,_12_February_1867_(422)_-_Google_Art_Project.jpg
+- Illustrations de Voyage d'Egypte et de Nubie - (Non identifié) ; Louis Mathieu Langlès, Frédérik Ludvig Norden, aut. du texte - btv1b23001087 (100 of 167).jpg by Langlès, Louis (1763-1824). Auteur du texte
+- Jean-François Champollion, by Léon Cogniet.jpg by Léon Cogniet (Public domain) — https://commons.wikimedia.org/wiki/File:Jean-François_Champollion,_by_Léon_Cogniet.jpg
+- Edward Lear - Amada, 6-50 am, 12 February 1867 (419) - Google Art Project.jpg by Edward Lear (Public domain) — https://commons.wikimedia.org/wiki/File:Edward_Lear_-_Amada,_6-50_am,_12_February_1867_(419)_-_Google_Art_Project.jpg
+- Edward Lear - Amada, 7-20 am, 12 February 1867 (421) - Google Art Project.jpg by Edward Lear (Public domain) — https://commons.wikimedia.org/wiki/File:Edward_Lear_-_Amada,_7-20_am,_12_February_1867_(421)_-_Google_Art_Project.jpg
+- Edward Lear - Amada, 9-30 am, 12 February 1867 - Google Art Project.jpg by Edward Lear (Public domain) — https://commons.wikimedia.org/wiki/File:Edward_Lear_-_Amada,_9-30_am,_12_February_1867_-_Google_Art_Project.jpg
+- Neues Reich. Dynastie XVIII. a - c Tempel von Amada; d - f Felsengrotte von Ellesîeh (el-Lessiya) (NYPL b14291191-38214).jpg by Scan by NYPL (Public domain) — https://commons.wikimedia.org/wiki/File:Neues_Reich._Dynastie_XVIII._a_-_c_Tempel_von_Amada;_d_-_f_Felsengrotte_von_Ellesîeh_(el-Lessiya)_(NYPL_b14291191-38214).jpg
+- AmadaTemple.jpg by Roland Unger (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:AmadaTemple.jpg
+- Cairo, Egyptian Museum, Antiquities, photo 60 of 97 - Archivio fotografico Museo Egizio, Turin Album3 058 (cropped).jpg by unknown author (CC0) — https://commons.wikimedia.org/wiki/File:Cairo,_Egyptian_Museum,_Antiquities,_photo_60_of_97_-_Archivio_fotografico_Museo_Egizio,_Turin_Album3_058_(cropped).jpg
+- Tempel Amada 002.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Tempel_Amada_002.jpg
+- Christiane Desroches Noblecourt - UNESCO Photobank (80306881).jpg by Michel Ravassard (CC BY-SA 3.0 igo) — https://commons.wikimedia.org/wiki/File:Christiane_Desroches_Noblecourt_-_UNESCO_Photobank_(80306881).jpg
+- Scheuerle Abu Simbel.jpg by TII Sales (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Scheuerle_Abu_Simbel.jpg
+- Assuan-Hochdamm 07.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Assuan-Hochdamm_07.jpg
+- Christiane Desroches Noblecourt - UNESCO Photobank (80306872).jpg by Michel Ravassard (CC BY-SA 3.0 igo) — https://commons.wikimedia.org/wiki/File:Christiane_Desroches_Noblecourt_-_UNESCO_Photobank_(80306872).jpg
+- Egyptian antiquities in the Louvre - Room 27 D201903.jpg by Tangopaso (Public domain) — https://commons.wikimedia.org/wiki/File:Egyptian_antiquities_in_the_Louvre_-_Room_27_D201903.jpg
+- Obélisque Place de la Concorde (Paris).JPG by ChloéN (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Obélisque_Place_de_la_Concorde_(Paris).JPG
+- Le desert vers Amada - panoramio.jpg by youssef\_alam (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Le_desert_vers_Amada_-_panoramio.jpg
+- De Gaulle 1961 (cropped).jpg by Steiner, Egon (CC BY-SA 3.0 de) — https://commons.wikimedia.org/wiki/File:De_Gaulle_1961_(cropped).jpg
+- Christiane Desroches Noblecourt - UNESCO Photobank (80306841).jpg by Michel Ravassard (CC BY-SA 3.0 igo) — https://commons.wikimedia.org/wiki/File:Christiane_Desroches_Noblecourt_-_UNESCO_Photobank_(80306841).jpg
+- President de Gaulle 14 juli, Bestanddeelnr 912-7335.jpg by Anefo (CC0) — https://commons.wikimedia.org/wiki/File:President_de_Gaulle_14_juli,_Bestanddeelnr_912-7335.jpg
+- Edward Lear - Amada, 7-30 am, 12 February 1867 (423) - Google Art Project.jpg by Edward Lear (Public domain) — https://commons.wikimedia.org/wiki/File:Edward_Lear_-_Amada,_7-30_am,_12_February_1867_(423)_-_Google_Art_Project.jpg
+- AmadaTempleHypostyl.jpg by Roland Unger (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:AmadaTempleHypostyl.jpg
+- En attendant les visiteurs du temple Al-derr - panoramio.jpg by youssef\_alam (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:En_attendant_les_visiteurs_du_temple_Al-derr_-_panoramio.jpg
+- Abu Simbel, Nefertari Temple, Lake Nasser, Egypt, Oct 2004.jpg by Przemyslaw "Blueshade" Idzkiewicz (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Abu_Simbel,_Nefertari_Temple,_Lake_Nasser,_Egypt,_Oct_2004.jpg
+- Lake Nasser Vista.jpg by unknown author (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Lake_Nasser_Vista.jpg
+- Tempel Derr 01.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Tempel_Derr_01.jpg
+- Lake Nasser in southern Egypt (iss069e004011).jpg by NASA Johnson Space Center (Public domain) — https://commons.wikimedia.org/wiki/File:Lake_Nasser_in_southern_Egypt_(iss069e004011).jpg
+- Egypt-9B-045 - Temple of Derr (2216651701).jpg by Dennis G. Jarvis (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Egypt-9B-045_-_Temple_of_Derr_(2216651701).jpg
+- Flickr - archer10 (Dennis) - Egypt-9B-048.jpg by Dennis G. Jarvis (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Flickr_-_archer10_(Dennis)_-_Egypt-9B-048.jpg
+- Egypt-7A-020 (2217415464).jpg by Dennis G. Jarvis (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Egypt-7A-020_(2217415464).jpg
+- Augustus before Mandulis and Wadjet, Temple of Kalabsha (also Temple of Mandulis), built as a tribute to Mandulis, a Nubian sun god, under the Ptolemies and then around 30 BC during the reign of Augustus, New Kalabsha, Lake Nasser, Egyp.jpg by Carole Raddato (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Augustus_before_Mandulis_and_Wadjet,_Temple_of_Kalabsha_(also_Temple_of_Mandulis),_built_as_a_tribute_to_Mandulis,_a_Nubian_sun_god,_under_the_Ptolemies_and_then_around_30_BC_during_the_reign_of_Augustus,_New_Kalabsha,_Lake_Nasser,_Egyp.jpg
+- Neu-Kalabscha Tempel 28.JPG by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Neu-Kalabscha_Tempel_28.JPG
+- Flickr - schmuela - IMG 6637.jpg by Karen Green (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Flickr_-_schmuela_-_IMG_6637.jpg
+- Flickr - schmuela - IMG 6677.jpg by Karen Green (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Flickr_-_schmuela_-_IMG_6677.jpg
+- Flickr - schmuela - IMG 6634.jpg by Karen Green (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Flickr_-_schmuela_-_IMG_6634.jpg
+- Flickr - archer10 (Dennis) - Egypt-7A-023.jpg by Dennis G. Jarvis (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Flickr_-_archer10_(Dennis)_-_Egypt-7A-023.jpg
+- Flickr - schmuela - IMG 6644.jpg by Karen Green (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Flickr_-_schmuela_-_IMG_6644.jpg
+- Egypt-7A-028 (2217415962).jpg by Dennis G. Jarvis (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Egypt-7A-028_(2217415962).jpg
+- Flickr - archer10 (Dennis) - Egypt-7A-032.jpg by Dennis G. Jarvis (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Flickr_-_archer10_(Dennis)_-_Egypt-7A-032.jpg
+- Illustration by David Roberts, digitally enhanced by rawpixel-com 26.jpg by Rawpixel (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Illustration_by_David_Roberts,_digitally_enhanced_by_rawpixel-com_26.jpg
+- Das Motorschiff "Amada" in Luxor am Westufer.jpg by UniDia (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Das_Motorschiff_"Amada"_in_Luxor_am_Westufer.jpg
+- Neu-Kalabscha 14.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Neu-Kalabscha_14.jpg
+- Neu-Kalabscha 28.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Neu-Kalabscha_28.jpg
+- Flickr - archer10 (Dennis) - Egypt-6A-001.jpg by Dennis G. Jarvis (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Flickr_-_archer10_(Dennis)_-_Egypt-6A-001.jpg
+- Neu-Kalabscha 05.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Neu-Kalabscha_05.jpg
+- Neu-Kalabscha 16.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Neu-Kalabscha_16.jpg
+- Neu-Kalabscha 01.JPG by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Neu-Kalabscha_01.JPG
+- Neu-Kalabscha 18.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Neu-Kalabscha_18.jpg
+- Kalabsha temple.JPG by Rémih (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Kalabsha_temple.JPG
+- Flickr - schmuela - IMG 6650.jpg by Karen Green (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Flickr_-_schmuela_-_IMG_6650.jpg
+- Neu-Kalabscha 07.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Neu-Kalabscha_07.jpg
+- 1550 bis 1070 v.Chr. ca. wurde der Luxor-Tempel erbaut. 02.jpg by Holger Uwe Schmitt (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:1550_bis_1070_v.Chr._ca._wurde_der_Luxor-Tempel_erbaut._02.jpg
+- Illustration by David Roberts, digitally enhanced by rawpixel-com 14.jpg by Rawpixel (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Illustration_by_David_Roberts,_digitally_enhanced_by_rawpixel-com_14.jpg
+- Aegypt1987-056 hg.jpg by H. Grobe (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Aegypt1987-056_hg.jpg
+- Thèbes. Louqsor (Luxor). Plan et coupe logitudinale du palais (NYPL b14212718-1268028).jpg by Impr. impériale (Public domain) — https://commons.wikimedia.org/wiki/File:Thèbes._Louqsor_(Luxor)._Plan_et_coupe_logitudinale_du_palais_(NYPL_b14212718-1268028).jpg
+- Luxor-Tempel 43.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Luxor-Tempel_43.jpg
+- Alexander the Great's Barque Chapel (14075130370).jpg by Jorge Láscar from Melbourne, Australia (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Alexander_the_Great's_Barque_Chapel_(14075130370).jpg
+- Luxor-Tempel Statuen Amun Mut 04.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Luxor-Tempel_Statuen_Amun_Mut_04.jpg
+- Luxor Museum Statuen Amun Mut 04.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Luxor_Museum_Statuen_Amun_Mut_04.jpg
+- 1معبد الاقصر 02.jpg by Amr Ahmed Mohammed Diab (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:1معبد_الاقصر_02.jpg
+- 27259- Gebel el-Silsila quarries.jpg by Panegyrics of Granovetter (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:27259-_Gebel_el-Silsila_quarries.jpg
+- A History of Art in Ancient Egypt Vol 1 (page 435 crop).jpg by unknown author (Public domain) — https://commons.wikimedia.org/wiki/File:A_History_of_Art_in_Ancient_Egypt_Vol_1_(page_435_crop).jpg
+- 1550 bis 1070 v.Chr. ca. wurde der Luxor-Tempel erbaut. 01.jpg by Holger Uwe Schmitt (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:1550_bis_1070_v.Chr._ca._wurde_der_Luxor-Tempel_erbaut._01.jpg
+- Obélisque, place de la Concorde, 8ème arrondissement, Paris. PH73522.jpg by Blancard, Hippolyte (1843 - 1924), photographe (CC0) — https://commons.wikimedia.org/wiki/File:Obélisque,_place_de_la_Concorde,_8ème_arrondissement,_Paris._PH73522.jpg
+- Egypt-3A-027 - Luxor (2217350862).jpg by Dennis G. Jarvis (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Egypt-3A-027_-_Luxor_(2217350862).jpg
+- Flickr - Gaspa - Luxor, Tempio (7).jpg by Francesco Gasparetti from Senigallia, Italy (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Luxor,_Tempio_(7).jpg
+- Alexander the Great's Barque Chapel (14259605682).jpg by Jorge Láscar from Melbourne, Australia (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Alexander_the_Great's_Barque_Chapel_(14259605682).jpg
+- 2005-04-10 (153) Grand colonnade of Luxor Temple.jpg by GT1976 (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:2005-04-10_(153)_Grand_colonnade_of_Luxor_Temple.jpg
+- Der Amon Tempel von Karnak bei Luxor. Eg2010 569WI.jpg by Kora27 (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Der_Amon_Tempel_von_Karnak_bei_Luxor._Eg2010_569WI.jpg
+- 1550-1070 v. Chr. entstand der Luxor-Tempel. 03.jpg by Holger Uwe Schmitt (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:1550-1070_v._Chr._entstand_der_Luxor-Tempel._03.jpg
+- Luxor-Tempel 22.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Luxor-Tempel_22.jpg
+- A Short History of the World, p0115.jpg by H. G. Wells (Public domain) — https://commons.wikimedia.org/wiki/File:A_Short_History_of_the_World,_p0115.jpg
+- 1300 Sphinxen säumten ursprünglich die Allee. 02.jpg by Holger Uwe Schmitt (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:1300_Sphinxen_säumten_ursprünglich_die_Allee._02.jpg
+- 1300 Sphinxen säumten ursprünglich die Allee. 07.jpg by Holger Uwe Schmitt (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:1300_Sphinxen_säumten_ursprünglich_die_Allee._07.jpg
+- Allée Sphinx - Louxor (EG) - 2025-12-04 - 12.jpg by Chabe01 (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Allée_Sphinx_-_Louxor_(EG)_-_2025-12-04_-_12.jpg
+- 1300 Sphinxen säumten ursprünglich die Allee. 04.jpg by Holger Uwe Schmitt (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:1300_Sphinxen_säumten_ursprünglich_die_Allee._04.jpg
+- LuxorTempleEgypt 2007feb9-12 byDanielCsorfoly 2.jpg by LuxorTempleEgypt\_2007feb9-12\_byDanielCsorfoly.JPG: Daniel Csörföly derivative work: JMCC1 (Public domain) — https://commons.wikimedia.org/wiki/File:LuxorTempleEgypt_2007feb9-12_byDanielCsorfoly_2.jpg
+- Luxor temple3.JPG by Effeietsanders (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Luxor_temple3.JPG
+- Flickr - Gaspa - Luxor, Tempio (2).jpg by Francesco Gasparetti from Senigallia, Italy (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Luxor,_Tempio_(2).jpg
+- Luxor Tempel 27.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Luxor_Tempel_27.jpg
+- Luxor Temple (14281904143).jpg by Jorge Láscar from Melbourne, Australia (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Luxor_Temple_(14281904143).jpg
+- Entrance to the great temple. Luxor., RP-F-F25403-AB.jpg by Rijksmuseum (CC0) — https://commons.wikimedia.org/wiki/File:Entrance_to_the_great_temple._Luxor.,_RP-F-F25403-AB.jpg
+- Egipto, 1882 "Iglesia en el templo de Luqsor" (21051717964).jpg by Fondo Antiguo de la Biblioteca de la Universidad de Sevilla from Sevilla, España (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Egipto,_1882_"Iglesia_en_el_templo_de_Luqsor"_(21051717964).jpg
+- Egipto, 1882 "La casa de Francia en el Templo de Luqsor" (21674381125).jpg by Fondo Antiguo de la Biblioteca de la Universidad de Sevilla from Sevilla, España (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Egipto,_1882_"La_casa_de_Francia_en_el_Templo_de_Luqsor"_(21674381125).jpg
+- Siwan pigeon towers 02.JPG by Michael Hermann (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Siwan_pigeon_towers_02.JPG
+- Professor Maspero, Emil Brugsch Bey, and Mohammed Abd-er-Rasoul. Photographed at the mouth of the shaft, Deir-el-Bahari.png by Edward Livingston Wilson (Public domain) — https://commons.wikimedia.org/wiki/File:Professor_Maspero,_Emil_Brugsch_Bey,_and_Mohammed_Abd-er-Rasoul._Photographed_at_the_mouth_of_the_shaft,_Deir-el-Bahari.png
+- Egypt; a temple in ruins; a man with a camel in the Wellcome V0037708.jpg by unknown author (CC BY 4.0) — https://commons.wikimedia.org/wiki/File:Egypt;_a_temple_in_ruins;_a_man_with_a_camel_in_the_Wellcome_V0037708.jpg
+- Francis Frith Karnak 1858.jpg by Francis Frith (Public domain) — https://commons.wikimedia.org/wiki/File:Francis_Frith_Karnak_1858.jpg
+- Flickr - schmuela - IMG 6135.jpg by Karen Green (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Flickr_-_schmuela_-_IMG_6135.jpg
+- Abu Haggag Mosque, Luxor Temple, Luxor, LG, EGY (48009639156).jpg by Warren LeMay from Chicago, IL, United States (CC0) — https://commons.wikimedia.org/wiki/File:Abu_Haggag_Mosque,_Luxor_Temple,_Luxor,_LG,_EGY_(48009639156).jpg
+- Abu el-Haggag R01.jpg by Marc Ryckaert (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Abu_el-Haggag_R01.jpg
+- Abu el-Haggag R08.jpg by Marc Ryckaert (CC BY 4.0) — https://commons.wikimedia.org/wiki/File:Abu_el-Haggag_R08.jpg
+- 1550 bis 1070 v. Chr. ca. wurde der Tempel von Luxor erbaut. 20.jpg by Holger Uwe Schmitt (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:1550_bis_1070_v._Chr._ca._wurde_der_Tempel_von_Luxor_erbaut._20.jpg
+- Luxor Karnak-Tempel 2016-03-21 Chonstempel 01.jpg by Djehouty (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Luxor_Karnak-Tempel_2016-03-21_Chonstempel_01.jpg
+- Karnak Tempel Chons 02.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Karnak_Tempel_Chons_02.jpg
+- Temple Khonsou Karnak - Louxor (EG) - 2025-12-04 - 10.jpg by Chabe01 (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Temple_Khonsou_Karnak_-_Louxor_(EG)_-_2025-12-04_-_10.jpg
+- Karnak Tempel Chons 13.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Karnak_Tempel_Chons_13.jpg
+- Karnak49.JPG by Rémih (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Karnak49.JPG
+- Karnak Khonsu Temple R01.jpg by Marc Ryckaert (MJJR) (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Karnak_Khonsu_Temple_R01.jpg
+- Karnak Tempel Chons 23.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Karnak_Tempel_Chons_23.jpg
+- Porte Ptolémée III Karnak - Louxor (EG) - 2025-12-04 - 1.jpg by Chabe01 (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Porte_Ptolémée_III_Karnak_-_Louxor_(EG)_-_2025-12-04_-_1.jpg
+- 02010 05762 Luxor Temple.jpg by Silar (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:02010_05762_Luxor_Temple.jpg
+- Karnak Tempel Chons 15.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Karnak_Tempel_Chons_15.jpg
+- Temple Khonsou Karnak - Louxor (EG) - 2025-12-04 - 11.jpg by Chabe01 (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Temple_Khonsou_Karnak_-_Louxor_(EG)_-_2025-12-04_-_11.jpg
+- Luxor Karnak-Tempel 2016-03-21 Chonstempel 06.jpg by Djehouty (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Luxor_Karnak-Tempel_2016-03-21_Chonstempel_06.jpg
+- Karnak Khonsou 080526.jpg by Neithsabes (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Karnak_Khonsou_080526.jpg
+- D205-les deux pylones du temple de ramses IV, à karnak.-L2-Ch6.png by Élisée Reclus (Public domain) — https://commons.wikimedia.org/wiki/File:D205-les_deux_pylones_du_temple_de_ramses_IV,_à_karnak.-L2-Ch6.png
+- Flickr - Gaspa - Tempio di Karnak, tempio di Konshu (3).jpg by Francesco Gasparetti from Senigallia, Italy (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Tempio_di_Karnak,_tempio_di_Konshu_(3).jpg
+- Karnak Tempel Chons 05.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Karnak_Tempel_Chons_05.jpg
+- Flickr - Gaspa - Tempio di Karnak, ingresso.jpg by Francesco Gasparetti from Senigallia, Italy (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Tempio_di_Karnak,_ingresso.jpg
+- Luxor Karnak-Tempel 2016-03-21 Chonstempel 03.jpg by Djehouty (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Luxor_Karnak-Tempel_2016-03-21_Chonstempel_03.jpg
+- A History of Art in Ancient Egypt Vol 1 (page 439 crop).jpg by unknown author (Public domain) — https://commons.wikimedia.org/wiki/File:A_History_of_Art_in_Ancient_Egypt_Vol_1_(page_439_crop).jpg
+- Karnak Tempel Chons 06.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Karnak_Tempel_Chons_06.jpg
+- Flickr - Gaspa - Tempio di Karnak, tempio di Konshu (1).jpg by Francesco Gasparetti from Senigallia, Italy (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Tempio_di_Karnak,_tempio_di_Konshu_(1).jpg
+- Karnak Tempel Chons 17.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Karnak_Tempel_Chons_17.jpg
+- Flickr - Gaspa - Tempio di Karnak, tempio di Konshu (5).jpg by Francesco Gasparetti from Senigallia, Italy (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Tempio_di_Karnak,_tempio_di_Konshu_(5).jpg
+- Karnak Tempel Chons 09.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Karnak_Tempel_Chons_09.jpg
+- Karnak Tempel Chons 11.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Karnak_Tempel_Chons_11.jpg
+- Temple Khonsou Karnak - Louxor (EG) - 2025-12-04 - 13.jpg by Chabe01 (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Temple_Khonsou_Karnak_-_Louxor_(EG)_-_2025-12-04_-_13.jpg
+- Karnak Tempel Chons 18.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Karnak_Tempel_Chons_18.jpg
+- Temple Khonsou Karnak - Louxor (EG) - 2025-12-04 - 17.jpg by Chabe01 (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Temple_Khonsou_Karnak_-_Louxor_(EG)_-_2025-12-04_-_17.jpg
+- Cleaning Test 01.JPG by Saiedhamed (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Cleaning_Test_01.JPG
+- Karnak Restoration (2347074313).jpg by Francisco Anzola (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Karnak_Restoration_(2347074313).jpg
+- Khonsu, from the Temple of Khonsu at Karnak, 18th dynasty ; National Museum of Egyptian Civilization, Cairo (1) (52086057167).jpg by Richard Mortel from Riyadh, Saudi Arabia (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Khonsu,_from_the_Temple_of_Khonsu_at_Karnak,_18th_dynasty_;_National_Museum_of_Egyptian_Civilization,_Cairo_(1)_(52086057167).jpg
+- Flickr - Gaspa - Tempio di Karnak, tempio di Konshu (7).jpg by Francesco Gasparetti from Senigallia, Italy (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Tempio_di_Karnak,_tempio_di_Konshu_(7).jpg
+- Karnak Tempel Chons 22.jpg by Olaf Tausch (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Karnak_Tempel_Chons_22.jpg
+- Temple Khonsou Karnak - Louxor (EG) - 2025-12-04 - 15.jpg by Chabe01 (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Temple_Khonsou_Karnak_-_Louxor_(EG)_-_2025-12-04_-_15.jpg
+- Karnak Entrance (2347896046).jpg by Francisco Anzola (CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Karnak_Entrance_(2347896046).jpg
